@@ -1,6 +1,291 @@
 {
   "status": "UpToDate",
   "advisory_ids": [],
+  "claims_version": 1,
+  "header": {
+    "version": 4,
+    "attestation_key_type": 2,
+    "tee_type": 129,
+    "qe_svn": 0,
+    "pce_svn": 0,
+    "qe_vendor_id": "939a7233f79c4ca9940a0db3957f0607",
+    "user_data": "0000000000000000000000000000000000000000"
+  },
+  "tee_type": 129,
+  "tcb": {
+    "status": "UpToDate",
+    "advisory_ids": [],
+    "eval_data_number": 20
+  },
+  "platform": {
+    "tcb_level": {
+      "tcb": {
+        "sgxtcbcomponents": [
+          {
+            "svn": 9
+          },
+          {
+            "svn": 9
+          },
+          {
+            "svn": 2
+          },
+          {
+            "svn": 2
+          },
+          {
+            "svn": 4
+          },
+          {
+            "svn": 1
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 6
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          }
+        ],
+        "tdxtcbcomponents": [
+          {
+            "svn": 5
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 9
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          },
+          {
+            "svn": 0
+          }
+        ],
+        "pcesvn": 11
+      },
+      "tcbDate": "2025-08-13T00:00:00Z",
+      "tcbStatus": "UpToDate",
+      "advisoryIDs": []
+    },
+    "tcb_date_tag": 1755043200,
+    "current_tcb_level": null,
+    "pck": {
+      "ppid": [
+        36,
+        49,
+        120,
+        251,
+        157,
+        114,
+        175,
+        65,
+        49,
+        45,
+        13,
+        184,
+        119,
+        227,
+        228,
+        50
+      ],
+      "cpu_svn": [
+        10,
+        10,
+        2,
+        2,
+        6,
+        1,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pce_svn": 13,
+      "pce_id": [
+        0,
+        0
+      ],
+      "fmspc": [
+        0,
+        128,
+        111,
+        5,
+        0,
+        0
+      ],
+      "sgx_type": 1,
+      "platform_instance_id": [
+        76,
+        215,
+        254,
+        84,
+        217,
+        48,
+        32,
+        173,
+        92,
+        225,
+        180,
+        126,
+        226,
+        222,
+        24,
+        177
+      ],
+      "dynamic_platform": "True",
+      "cached_keys": "False",
+      "smt_enabled": "True",
+      "platform_provider_id": null
+    },
+    "root_key_id": [
+      70,
+      228,
+      3,
+      189,
+      52,
+      240,
+      90,
+      63,
+      40,
+      23,
+      171,
+      155,
+      173,
+      202,
+      172,
+      199,
+      255,
+      201,
+      142,
+      15,
+      38,
+      16,
+      8,
+      205,
+      48,
+      218,
+      233,
+      54,
+      202,
+      206,
+      24,
+      213,
+      220,
+      245,
+      142,
+      239,
+      49,
+      70,
+      54,
+      19,
+      222,
+      21,
+      112,
+      213,
+      22,
+      32,
+      9,
+      147
+    ],
+    "pck_crl_num": 1,
+    "root_ca_crl_num": 1
+  },
+  "qe": {
+    "tcb_level": {
+      "tcb": {
+        "isvsvn": 4
+      },
+      "tcbDate": "2025-08-13T00:00:00Z",
+      "tcbStatus": "UpToDate",
+      "advisoryIDs": []
+    },
+    "report": {
+      "cpu_svn": "0a0aff1b06ff00060000000000000000",
+      "misc_select": 0,
+      "reserved1": "00000000000000000000000000000000000000000000000000000000",
+      "attributes": "1500000000000000e700000000000000",
+      "mr_enclave": "e5a3a7b5d830c2953b98534c6c59a3a34fdc34e933f7f5898f0a85cf08846bca",
+      "reserved2": "0000000000000000000000000000000000000000000000000000000000000000",
+      "mr_signer": "dc9e2a7c6f948f17474e34a7fc43ed030f7c1563f1babddf6340c82e0e54a8c5",
+      "reserved3": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "isv_prod_id": 2,
+      "isv_svn": 6,
+      "reserved4": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "report_data": "0b15e8ae4cea14ea9dfd49e280f7d1ec96a4d6bd26de591ce5821e74b84f39eb0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "tcb_eval_data_number": 20
+  },
+  "earliest_issue_date": 1526899510,
+  "latest_issue_date": 1798677639,
+  "earliest_expiration_date": 1801267466,
+  "qe_iden_earliest_issue_date": 1526899510,
+  "qe_iden_latest_issue_date": 1798675466,
+  "qe_iden_earliest_expiration_date": 1801267466,
   "report": {
     "TD10": {
       "tee_tcb_svn": "0f010a00000000000000000000000000",
@@ -9,28 +294,19 @@
       "seam_attributes": "0000000000000000",
       "td_attributes": "0000001000000000",
       "xfam": "e702060000000000",
-      "mr_td": "f21e6b48743fe14c2d090078ca1197f09ae4c99438677f2c79901ef80e2aeefe2f9a7eb6e3eb3b5047c4f1511731e5d3",
+      "mr_td": "8fd75eca6224a7adfb22d3c65d41cd0e8ba0e5d9a67d97f084fafa9aa2c1eff61829137cfd58e7e3cdaa7602c58912c5",
       "mr_config_id": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "mr_owner": "3100553261a68feb93407e9207e5d5ecb6c2b73ae730c2787220a9fab81d5ccfc70355c9b774b5e43b68f3d36d26dcb2",
+      "mr_owner": "1c428efd1536752b27e73853118b2fee8fd302dc404973bec04ec6659a3f9d54ee346449ebe72c01d61d5598a9afd1f3",
       "mr_owner_config": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "rt_mr0": "48ab35e114e8a9fc0e8c35ab171c457c36d40ae5f040c738e51cc4ba6cdf7c371a7d877ff3f12e2af3fd8745682f9693",
-      "rt_mr1": "40176c948c94d066a1cabe0cb8cc6f5e5861f96e59657bd6e5b28796dca17bf9528390c85d46a33eb8027250e11bb278",
-      "rt_mr2": "dbeaa5a05d326f607cd5da2e98e601f4479439b9ce9c37f81617acb817ecf7b797413f387c963146df4d0061fa9f17f6",
+      "rt_mr0": "c203fa63240082a48473c0f64f16d18837d709429fc656c387f37788564adbf865bf7526ee2bbaeea9db225a92d660b8",
+      "rt_mr1": "22225e90f1b0287fb691910910ba2eb41a7ccf700f00ae920003a48438c16e6d13d9ac227cb4b4cf8da326d166d7fe39",
+      "rt_mr2": "390e80593d3dbd2aaac10d7f013ee5141a003d47f0fe41e7633befcdbcd1145fe36efec9c4378e31443afb9ff77c67ee",
       "rt_mr3": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-      "report_data": "01eb80b85e4ca5b58a3f46d72d821d435a9268bf76028be77fd8a50039185f20dd75f45b6739ad701971ad7ef18e0f5024a0574f8f71711a3fc56f07f114c348"
+      "report_data": "9554747eab6996dca0d4b2889a916ce057e6e9fa142f35866b57269817b1b17859f7e01e2ed890a0e29d2916a4fa61cd1e540998048f673d80a2710db680d792"
     }
   },
-  "ppid": "d560782cbceccc1f086bdf0e0b46b1f1",
-  "qe_status": {
-    "status": "UpToDate",
-    "advisory_ids": []
-  },
-  "platform_status": {
-    "status": "UpToDate",
-    "advisory_ids": []
-  },
-  "verification_tool": "dcap-qvl 0.6.5",
-  "verification_time_unix": 1793889452,
-  "verification_time_utc": "2026-11-05T14:37:32+00:00",
+  "verification_tool": "dcap-qvl 0.7.1",
+  "verification_time_unix": 1798679701,
+  "verification_time_utc": "2026-12-31T01:15:01+00:00",
   "collateral_source": "https://api.trustedservices.intel.com"
 }

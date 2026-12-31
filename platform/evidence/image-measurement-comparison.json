@@ -1,30 +1,196 @@
 {
-  "GPT": {
-    "expected": "26106a0764d3bb2c158a5c44654c39f885066641f992963cd2378eb0dc8e53f0c526014d0b41f2d0f12c10e6be7c4687",
-    "measured": "26106a0764d3bb2c158a5c44654c39f885066641f992963cd2378eb0dc8e53f0c526014d0b41f2d0f12c10e6be7c4687",
-    "matches": true
+  "gpt": {
+    "sha384": "a0a54c3fc930f0ccb9adeb19104cb2085a8e932dc43f845d9318f5cc4c66572f2d616939422e58472470d8da2c4dd74e",
+    "event_bytes": 484,
+    "disk_guid": "93d5f617-c0bc-425a-b13d-24817f2f0286",
+    "sector_size": 512,
+    "partition_count": 3,
+    "esp_start_lba": 2048,
+    "esp_size_lba": 532480
   },
-  "UKI": {
-    "expected": "37cf8b4aefc9aef44a52fb09f93b3618d64d8931f964bf9a81e25734e0cbbeb342f245c1d13d7e7bb3951b608c525419",
-    "measured": "37cf8b4aefc9aef44a52fb09f93b3618d64d8931f964bf9a81e25734e0cbbeb342f245c1d13d7e7bb3951b608c525419",
-    "matches": true
+  "uki_sha384": "ef2afcb7d5e12174bbf77dd923050a2cbc80313f908e72091612acf96a8be210bf6205feec2b8a56231f17aeb845cf16",
+  "expected": {
+    "mrtd": "8fd75eca6224a7adfb22d3c65d41cd0e8ba0e5d9a67d97f084fafa9aa2c1eff61829137cfd58e7e3cdaa7602c58912c5",
+    "rtmr0": "c203fa63240082a48473c0f64f16d18837d709429fc656c387f37788564adbf865bf7526ee2bbaeea9db225a92d660b8",
+    "rtmr1": "22225e90f1b0287fb691910910ba2eb41a7ccf700f00ae920003a48438c16e6d13d9ac227cb4b4cf8da326d166d7fe39",
+    "rtmr2": "390e80593d3dbd2aaac10d7f013ee5141a003d47f0fe41e7633befcdbcd1145fe36efec9c4378e31443afb9ff77c67ee",
+    "rtmr3": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "rtmr1_events": [
+      {
+        "type": 2147483655,
+        "description": "Calling EFI Application from Boot Option",
+        "sha384": "77a0dab2312b4e1e57a84d865a21e5b2ee8d677a21012ada819d0a98988078d3d740f6346bfe0abaa938ca20439a8d71"
+      },
+      {
+        "type": 4,
+        "description": "separator",
+        "sha384": "394341b7182cd227c5c6b07ef8000cdfd86136c4292b8e576573ad7ed9ae41019f5818b4b971c9effc60e1ad9f1289f0"
+      },
+      {
+        "type": 2147483654,
+        "description": "GPT",
+        "sha384": "a0a54c3fc930f0ccb9adeb19104cb2085a8e932dc43f845d9318f5cc4c66572f2d616939422e58472470d8da2c4dd74e"
+      },
+      {
+        "type": 2147483651,
+        "description": "UKI Authenticode",
+        "sha384": "ef2afcb7d5e12174bbf77dd923050a2cbc80313f908e72091612acf96a8be210bf6205feec2b8a56231f17aeb845cf16"
+      },
+      {
+        "type": 2147483655,
+        "description": "Exit Boot Services Invocation",
+        "sha384": "214b0bef1379756011344877743fdc2a5382bac6e70362d624ccf3f654407c1b4badf7d8f9295dd3dabdef65b27677e0"
+      },
+      {
+        "type": 2147483655,
+        "description": "Exit Boot Services Returned with Success",
+        "sha384": "0a2e01c85deae718a530ad8c6d20a84009babe6c8989269e950d8cf440c6e997695e64d455c4174a652cd080f6230b74"
+      }
+    ],
+    "rtmr2_events": [
+      {
+        "type": 13,
+        "description": ".linux name",
+        "sha384": "2fdc8531577607d99031d70fb3063e9e4aecf50a7eaa9c2b0bcda5c5a6e111302996c138465920cadea4416d36089651"
+      },
+      {
+        "type": 13,
+        "description": ".linux contents",
+        "sha384": "6ce2fa279d15f1ced00fcb55a1d7dffadc994f165d74a33e28c0d782e13556cad3a6b9139465ad5eb73832795e8f1c94"
+      },
+      {
+        "type": 13,
+        "description": ".osrel name",
+        "sha384": "1d6077a2797911c374edbc610fa01e184a1e8e4492ff35a1e355efeaf330e7c8cb03492dac7ee13d3efa6f099e0bbc81"
+      },
+      {
+        "type": 13,
+        "description": ".osrel contents",
+        "sha384": "80a288dacb9d8a4c4176ba566b298e03d45c7e4820ab41c0a550495b00a721d23052ad767da37465d78e46068956441f"
+      },
+      {
+        "type": 13,
+        "description": ".cmdline name",
+        "sha384": "93c4536618d5be4a74e2cb9caa0a4d8975ce70dc9efe0c53aa4cedbcda9d02f60c8a68fd01f960b876f9dd31818a6f41"
+      },
+      {
+        "type": 13,
+        "description": ".cmdline contents",
+        "sha384": "f71366c8faced0982310f20e80f207314ae261460a53071b544e3430d1ee09630e50daa33247da4dcba7d0240f7bc009"
+      },
+      {
+        "type": 13,
+        "description": ".initrd name",
+        "sha384": "1bcd2ed729fb9dc7b1a168ab4a6e2e04b66d7405ea2622d666780ec9f1eceb031010f0bdf37c46ab34e6a7201b73d5ae"
+      },
+      {
+        "type": 13,
+        "description": ".initrd contents",
+        "sha384": "bcedbc811cfadac5abdb862d0029650a503e03cf99c8080355c9d24fa1fc896585ae9758ae1361f3937835b079d25519"
+      },
+      {
+        "type": 13,
+        "description": ".uname name",
+        "sha384": "16b48d924b98bdfe9d5c97983801443e5371dae2de1a9911636b417b1b14a7d54d9c648a8c64510c3dbd5d6060387171"
+      },
+      {
+        "type": 13,
+        "description": ".uname contents",
+        "sha384": "f3981a90f87e96abb0bc847f25a983d58ffb815e8b8e1636e3ccfdc9d778577da72d72e23bebda2bc0bbcc398f1d3bd7"
+      },
+      {
+        "type": 13,
+        "description": ".sbat name",
+        "sha384": "52a957bc706ceae8f202046a07342684b10ce67c73756def7713fe1246935abe07f7043f6b76d78e1e05772aaa46c56c"
+      },
+      {
+        "type": 13,
+        "description": ".sbat contents",
+        "sha384": "8ca352ede2cc2d88bc9eca63be5416161668df72872abaa1262db3e3c96d55ef2353301dcb27c4127b82669b182e8b05"
+      }
+    ]
   },
-  "sections": {
-    ".sbat": "8ca352ede2cc2d88bc9eca63be5416161668df72872abaa1262db3e3c96d55ef2353301dcb27c4127b82669b182e8b05",
-    ".osrel": "80a288dacb9d8a4c4176ba566b298e03d45c7e4820ab41c0a550495b00a721d23052ad767da37465d78e46068956441f",
-    ".cmdline": "67c8635233672cbdcb38955205e1bc51e93015f5806edcc6d5b8a0ce92b0692060c7e4df48e5814d909fd4dd2d46990d",
-    ".uname": "f3981a90f87e96abb0bc847f25a983d58ffb815e8b8e1636e3ccfdc9d778577da72d72e23bebda2bc0bbcc398f1d3bd7",
-    ".linux": "6ce2fa279d15f1ced00fcb55a1d7dffadc994f165d74a33e28c0d782e13556cad3a6b9139465ad5eb73832795e8f1c94",
-    ".initrd": "69db0f72c72684b7a68ff4b76261510dc9335bea5dd67565482d5ab2a0a1b4ba82ed0b817496ef9cd73ede70e4f783de"
-  },
-  "disk_sha256": "2ab0c72bbe5ca83644356a09e4331d26a6fc811f4f37849e4447f41d837fab18",
-  "stub_sha256": "81860e6a527c0cff65c8c8c238618b86c97397a6d2e7680eac3586f5cc811240",
-  "independently_recalculated_from_artifacts": true,
-  "uki_source": "BOOTX64.EFI extracted directly from the authenticated disk archive",
-  "exported_uki": {
-    "sha256": "a2525d13b08152a2422fea203ada868360a411e57c81f5824c8da3935c51bb3b",
-    "pe_coff_sha384": "e9f91d53364e029089912c5b0f2d2425903342dc8505efc2c10ac0de6fde55bfb67a1556560870de4fca679ccde390f2",
-    "matches_booted_uki": false,
-    "reason": "package-image invokes objcopy --dump-section without an output file, rewriting its input; the boot disk is unaffected"
-  }
+  "three_disk_rtmr0": "239c2648d36760de55c4caa8d9bab9064fb87845f7e255400e60886cafe73e2819cdec4b624836a242ae297d4bbfa9d8",
+  "three_disk_events": [
+    {
+      "type": 2147483659,
+      "description": "TD HOB",
+      "sha384": "d587edd195019c7d650a7f6d2df37275e2fb2250d21770f02c4df72457b74dcd659d9974f645d708446ca9af192593b4"
+    },
+    {
+      "type": 2147483658,
+      "description": "configuration firmware volume",
+      "sha384": "ff46b9e8ffb8ef8657e2004db29aba1364edcb33beddf4ac43fd6eb938019473aa887f83b28bae688fa796031bafdeb7"
+    },
+    {
+      "type": 2147483649,
+      "description": "SecureBoot variable",
+      "sha384": "cfa4e2c606f572627bf06d5669cc2ab1128358d27b45bc63ee9ea56ec109cfafb7194006f847a6a74b5eaed6b73332ec"
+    },
+    {
+      "type": 2147483649,
+      "description": "PK variable",
+      "sha384": "a763553c9606770cd3a5e607f8e0c1ef01cdf2555af753fa3a1f6afe43eb7b2a0af4a6f80fd8e4dd10459668f3b011e0"
+    },
+    {
+      "type": 2147483649,
+      "description": "KEK variable",
+      "sha384": "fd111537e6c0f7ca64fd189ee784cde86214e8495dbc36cd0ccbb5006377d250ab352fe05378bac5a81fa3132c58851e"
+    },
+    {
+      "type": 2147483649,
+      "description": "db variable",
+      "sha384": "0968b4cf1dde5df9983f718588e67eca142ba481ba1e517e97c701e740641027ad891a7e9da539cae4e17df0a9d22322"
+    },
+    {
+      "type": 2147483649,
+      "description": "dbx variable",
+      "sha384": "4285252d954a0241a9788ee5c54ea6e0f1e0df7ff39c7c1ea81888cfd2d37a4b7888f38a2c0e0b6336df972ed6cbadd9"
+    },
+    {
+      "type": 4,
+      "description": "separator",
+      "sha384": "394341b7182cd227c5c6b07ef8000cdfd86136c4292b8e576573ad7ed9ae41019f5818b4b971c9effc60e1ad9f1289f0"
+    },
+    {
+      "type": 10,
+      "description": "ACPI data 1",
+      "sha384": "dbc2b33fe6f47205c07a491cd3a7d5c57683fca2b84ca0799444b7a19b8bfc10490af2ebb6db667b1ced7e5733770301"
+    },
+    {
+      "type": 10,
+      "description": "ACPI data 2",
+      "sha384": "19e811399e9b0b020cd8611e23c7e19ffbecb6986676f14da88cf26007187e3b9174543d84a2a6a0d24c347af87b2265"
+    },
+    {
+      "type": 10,
+      "description": "ACPI data 3",
+      "sha384": "104ff0fedd64841a1b563e11659354a461d0dc0f6940be0c6b0a0061e78b276265b16da4b7c0868cc839e57a02d011d3"
+    },
+    {
+      "type": 2147483650,
+      "description": "BootOrder variable",
+      "sha384": "d91b4ab46b54bed85a625ee1e38155898aba5dafb049518bde1ff3f86382b8650484aba151b9fc256c2ffba43223c6fd"
+    },
+    {
+      "type": 2147483650,
+      "description": "Boot0001 NVMe option",
+      "sha384": "a25333c7aec2e0993034938c7f11893b3c2bcaf67e88c342a3d586f6f7fae2c6a1247a9ed86988080a6d4be497d4fbb6"
+    },
+    {
+      "type": 2147483650,
+      "description": "Boot0002 variable",
+      "sha384": "9068065754ff3ae3dd58a5897535eeaf62a19a6757d82dd91349c41bae2e3f208e268abba2a4378bc5c8d1acf2fd260f"
+    },
+    {
+      "type": 2147483650,
+      "description": "Boot0003 variable",
+      "sha384": "bf0c79530728b35b23e144594aec2af3e73aa5aeb76abb4e825de701e6f39cdf3b6724c07c1685dc9c3406c262033ac2"
+    },
+    {
+      "type": 2147483650,
+      "description": "Boot0000 UI application option",
+      "sha384": "23ada07f5261f12f34a0bd8e46760962d6b4d576a416f1fea1c64bc656b1d28eacf7047ae6e967c58fd2a98bfa74c298"
+    }
+  ]
 }

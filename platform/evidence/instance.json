@@ -2,7 +2,7 @@
   "confidentialInstanceConfig": {
     "confidentialInstanceType": "TDX"
   },
-  "creationTimestamp": "2026-11-05T06:34:23.390-08:00",
+  "creationTimestamp": "2026-12-30T17:13:55.983-08:00",
   "disks": [
     {
       "architecture": "X86_64",
@@ -31,14 +31,14 @@
         "https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/licenses/ubuntu-2604-lts"
       ],
       "mode": "READ_WRITE",
-      "source": "https://www.googleapis.com/compute/v1/projects/cypherpunklabs/zones/us-central1-a/disks/ada-image-qualify-b3cbb301",
+      "source": "https://www.googleapis.com/compute/v1/projects/cypherpunklabs/zones/us-central1-a/disks/ada-qualify-20261231-v023",
       "type": "PERSISTENT"
     }
   ],
-  "id": "1788544193191292160",
-  "lastStartTimestamp": "2026-11-05T06:34:36.504-08:00",
+  "id": "6145009343513760444",
+  "lastStartTimestamp": "2026-12-30T17:14:03.283-08:00",
   "machineType": "https://www.googleapis.com/compute/v1/projects/cypherpunklabs/zones/us-central1-a/machineTypes/c3-standard-4",
-  "name": "ada-image-qualify-b3cbb301",
+  "name": "ada-qualify-20261231-v023",
   "networkInterfaces": [
     {
       "nicType": "GVNIC"

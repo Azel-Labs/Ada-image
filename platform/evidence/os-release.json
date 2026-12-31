@@ -1,7 +1,7 @@
 {
   "architecture": "x86_64",
   "boot": {
-    "dm_verity_root_hash": "4ca914f32efa5ac5f0f73be1d78a1a580ef94801d40d920e528fff693e69f34c",
+    "dm_verity_root_hash": "7050783b85f73ed965ec66ab7eec4f4e26d1c41bf397f492be278f0afc9b8b29",
     "gpt_event": {
       "disk_guid": "93d5f617-c0bc-425a-b13d-24817f2f0286",
       "esp_size_lba": 532480,
@@ -9,19 +9,19 @@
       "event_bytes": 484,
       "partition_count": 3,
       "sector_size": 512,
-      "sha384": "26106a0764d3bb2c158a5c44654c39f885066641f992963cd2378eb0dc8e53f0c526014d0b41f2d0f12c10e6be7c4687"
+      "sha384": "a0a54c3fc930f0ccb9adeb19104cb2085a8e932dc43f845d9318f5cc4c66572f2d616939422e58472470d8da2c4dd74e"
     },
-    "kernel_command_line": "console=ttyS0 ro panic=10 systemd.show_status=yes roothash=4ca914f32efa5ac5f0f73be1d78a1a580ef94801d40d920e528fff693e69f34c",
+    "kernel_command_line": "console=ttyS0 ro panic=10 systemd.show_status=yes roothash=7050783b85f73ed965ec66ab7eec4f4e26d1c41bf397f492be278f0afc9b8b29",
     "sections_sha256": {
-      ".cmdline": "15c04a73dedd8710f1b8a51fb87e5f8de4b5d7bfa7e705815e6b3a62c7a97ba8",
-      ".initrd": "e34019e739cb94e128a35003b1414afba7f6a4fbb584cf24b367cd6bb6e9210e",
+      ".cmdline": "560d4fcec58b6471c737a760feb0513e9176c0f4e13e5ede2a79ec4d0560e5d9",
+      ".initrd": "a2dcbc6f4bace07ee9c53907b4e1779099594076e85d84b92257221d317b0ba4",
       ".linux": "6c6fedb7573d36db1e655569d51925089e88d964814b9ba43ae41eaee0be55b7",
       ".osrel": "e3e645f075820d6dd6757fb809b6cf876e5f29d10083b6b05c1da00f4257b2f1",
       ".sbat": "64fb2be5405275a22622bbf68c538a9e2d41e987755c03ee2a56576ad41c6bf4",
       ".uname": "cc56941400c35e89346e158e90de840b07e23dfc76af3e6eb0f1cb324abb0234"
     },
     "secure_boot": false,
-    "uki_pe_coff_sha384": "37cf8b4aefc9aef44a52fb09f93b3618d64d8931f964bf9a81e25734e0cbbeb342f245c1d13d7e7bb3951b608c525419"
+    "uki_pe_coff_sha384": "ef2afcb7d5e12174bbf77dd923050a2cbc80313f908e72091612acf96a8be210bf6205feec2b8a56231f17aeb845cf16"
   },
   "build_workflow": ".github/workflows/image.yml",
   "configuration": {
@@ -31,42 +31,42 @@
   },
   "disk": {
     "partitions_sha256": {
-      "root": "c961d321392f3dc95beae8285190d4a4d2ca119dadf321df03f223cc3637aa02",
-      "verity": "161e869bf03044b21de890d5b3cc1cb8a4c5b24fe1bc7de2662e65e00e9b08e9"
+      "root": "bf1756315bcdde5a5d382f0c0826ad7d73fc225f07c82e3500ae1dbcc990a08b",
+      "verity": "d479e8db8a70093686aaaa8e586009a51783ffbe5a7b2eceeaad02e73e1105f7"
     },
-    "sha256": "2ab0c72bbe5ca83644356a09e4331d26a6fc811f4f37849e4447f41d837fab18",
+    "sha256": "74d6ae47e776abea125e0e3d5444eb060fe92d4140cb6ec588aa510f0bbdccbe",
     "size": 1073741824
   },
   "distribution": "ubuntu",
   "distribution_release": "resolute",
   "files": {
     "ada-image-gcp.tar.gz": {
-      "sha256": "6f1357edf7911df53a86c78df51cf3dbc539fdd16b426c1781734a1aa0103490",
-      "size": 441507963
+      "sha256": "6bee486c8d5c0ea347350bc75cfcc72483364b75ff9c72298159af1d3bed7a76",
+      "size": 441507890
     },
     "ada-image.efi": {
-      "sha256": "a2525d13b08152a2422fea203ada868360a411e57c81f5824c8da3935c51bb3b",
-      "size": 57919488
+      "sha256": "9e11148e5139569b86e562c5725ebb075b0f31fef90174147c6df6f1dcbb056a",
+      "size": 57939456
     },
     "boot-check.json": {
       "sha256": "3277927d2670322c44df0019936f87cdc0489068a01eb63c0a7543d94d8d1090",
       "size": 311
     },
     "cmdline": {
-      "sha256": "d03ddb676e5bab05b6397e35e1210702c9189e94f29b94bb1cea270c7b50dc8c",
+      "sha256": "ee796533d5abf507813b133b28389d0c04179ec2a65b1ac0d1eee31a65d34a35",
       "size": 123
     },
     "gcp-tdx-platform-profile.json": {
-      "sha256": "7fff6db8bbdef6d7558b1b029d3005d4402c5a57e6d184b386d2b051c64aca61",
-      "size": 7465
+      "sha256": "95be0d9b0b3a9435e61c7df70ac38bbf74085fc26e382704c90577a8e8fd16c5",
+      "size": 7536
     },
     "image-tools.tar.gz": {
-      "sha256": "b2357e22a836f0628b36fd7fc0869337fcdb299b290ac4e300bfc01384bbda5d",
-      "size": 23057
+      "sha256": "df2bc302d012f694c33d04b0a1e9bf84c438ee8434c4ce5d1cb4a9de5c351c98",
+      "size": 23066
     },
     "initrd": {
-      "sha256": "e34019e739cb94e128a35003b1414afba7f6a4fbb584cf24b367cd6bb6e9210e",
-      "size": 40313984
+      "sha256": "a2dcbc6f4bace07ee9c53907b4e1779099594076e85d84b92257221d317b0ba4",
+      "size": 40314096
     },
     "linuxx64.efi.stub": {
       "sha256": "81860e6a527c0cff65c8c8c238618b86c97397a6d2e7680eac3586f5cc811240",
@@ -81,8 +81,8 @@
       "size": 19109
     },
     "platform-evidence.tar.gz": {
-      "sha256": "8b6420a40faa322ef6efb5635d989c0e43b9df6d4e60105659841d99f7118d1b",
-      "size": 73082
+      "sha256": "b0d613a120d2fc9b64821ffe1c3c1a8a8f7367364b395e50a17ce61d79bb4ae5",
+      "size": 78026
     },
     "uname": {
       "sha256": "cc56941400c35e89346e158e90de840b07e23dfc76af3e6eb0f1cb324abb0234",
@@ -106,9 +106,9 @@
   "nix_lock_sha256": "6e7d12ab099dd5df29691985c7f9cec8dc3236f6f83e52ed0875911ac977ef6b",
   "platform_appraisal": {
     "expected_boot": {
-      "mrtd": "c1ee9c16e3afc506cfe042c5b846a368528f3b37618eafb27469bc114cf914e9222c91618470e7f2b28ac360968270a5",
-      "rtmr0": "c49d22aff6edb37cb6178defb05e0e2b512c26960e6ee73b1ea303365a31def807ab2ad71e5874236feca2ca552c6307",
-      "rtmr1": "40176c948c94d066a1cabe0cb8cc6f5e5861f96e59657bd6e5b28796dca17bf9528390c85d46a33eb8027250e11bb278",
+      "mrtd": "f21e6b48743fe14c2d090078ca1197f09ae4c99438677f2c79901ef80e2aeefe2f9a7eb6e3eb3b5047c4f1511731e5d3",
+      "rtmr0": "48ab35e114e8a9fc0e8c35ab171c457c36d40ae5f040c738e51cc4ba6cdf7c371a7d877ff3f12e2af3fd8745682f9693",
+      "rtmr1": "22225e90f1b0287fb691910910ba2eb41a7ccf700f00ae920003a48438c16e6d13d9ac227cb4b4cf8da326d166d7fe39",
       "rtmr1_events": [
         {
           "description": "Calling EFI Application from Boot Option",
@@ -122,12 +122,12 @@
         },
         {
           "description": "GPT",
-          "sha384": "26106a0764d3bb2c158a5c44654c39f885066641f992963cd2378eb0dc8e53f0c526014d0b41f2d0f12c10e6be7c4687",
+          "sha384": "a0a54c3fc930f0ccb9adeb19104cb2085a8e932dc43f845d9318f5cc4c66572f2d616939422e58472470d8da2c4dd74e",
           "type": 2147483654
         },
         {
           "description": "UKI Authenticode",
-          "sha384": "37cf8b4aefc9aef44a52fb09f93b3618d64d8931f964bf9a81e25734e0cbbeb342f245c1d13d7e7bb3951b608c525419",
+          "sha384": "ef2afcb7d5e12174bbf77dd923050a2cbc80313f908e72091612acf96a8be210bf6205feec2b8a56231f17aeb845cf16",
           "type": 2147483651
         },
         {
@@ -141,7 +141,7 @@
           "type": 2147483655
         }
       ],
-      "rtmr2": "dbeaa5a05d326f607cd5da2e98e601f4479439b9ce9c37f81617acb817ecf7b797413f387c963146df4d0061fa9f17f6",
+      "rtmr2": "390e80593d3dbd2aaac10d7f013ee5141a003d47f0fe41e7633befcdbcd1145fe36efec9c4378e31443afb9ff77c67ee",
       "rtmr2_events": [
         {
           "description": ".linux name",
@@ -170,7 +170,7 @@
         },
         {
           "description": ".cmdline contents",
-          "sha384": "67c8635233672cbdcb38955205e1bc51e93015f5806edcc6d5b8a0ce92b0692060c7e4df48e5814d909fd4dd2d46990d",
+          "sha384": "f71366c8faced0982310f20e80f207314ae261460a53071b544e3430d1ee09630e50daa33247da4dcba7d0240f7bc009",
           "type": 13
         },
         {
@@ -180,7 +180,7 @@
         },
         {
           "description": ".initrd contents",
-          "sha384": "69db0f72c72684b7a68ff4b76261510dc9335bea5dd67565482d5ab2a0a1b4ba82ed0b817496ef9cd73ede70e4f783de",
+          "sha384": "bcedbc811cfadac5abdb862d0029650a503e03cf99c8080355c9d24fa1fc896585ae9758ae1361f3937835b079d25519",
           "type": 13
         },
         {
@@ -221,8 +221,8 @@
     },
     "live_quote_verified": false,
     "profile": "gcp-tdx-platform-profile.json",
-    "profile_id": "gcp-c3-standard-4-20261014",
-    "profile_sha256": "7fff6db8bbdef6d7558b1b029d3005d4402c5a57e6d184b386d2b051c64aca61",
+    "profile_id": "gcp-c3-standard-4-20261105",
+    "profile_sha256": "95be0d9b0b3a9435e61c7df70ac38bbf74085fc26e382704c90577a8e8fd16c5",
     "quote_requirements": {
       "allowed_advisory_ids": [],
       "debug": false,
@@ -237,14 +237,14 @@
     "status": "included"
   },
   "schema": 1,
-  "source_commit": "b3cbb3013a0961eaa2e0a78b8c9bccd4686ac00a",
-  "source_ref": "refs/heads/main",
+  "source_commit": "323b41627689e211b8cf70409326b556842151f6",
+  "source_ref": "refs/tags/v0.2.2",
   "source_repository": "Azel-Labs/Ada-image",
-  "tag": "v0.2.1",
+  "tag": "v0.2.2",
   "tdx_tools_revision": "b0a2dd8100a04a52310c6f7869dbc14297e39e8b",
   "ubuntu_snapshot": "20261009T000000Z",
-  "version": "0.2.1",
-  "workflow_commit": "b3cbb3013a0961eaa2e0a78b8c9bccd4686ac00a",
+  "version": "0.2.2",
+  "workflow_commit": "323b41627689e211b8cf70409326b556842151f6",
   "workload": {
     "archive": "/mnt/workload/workload.tar",
     "contract": "ada-image.workload.v1",

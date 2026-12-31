@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "kind": "ada-image.gcp-tdx-platform.v1",
-  "id": "gcp-c3-standard-4-20261105",
-  "mrtd": "f21e6b48743fe14c2d090078ca1197f09ae4c99438677f2c79901ef80e2aeefe2f9a7eb6e3eb3b5047c4f1511731e5d3",
+  "id": "gcp-c3-standard-4-20261231",
+  "mrtd": "8fd75eca6224a7adfb22d3c65d41cd0e8ba0e5d9a67d97f084fafa9aa2c1eff61829137cfd58e7e3cdaa7602c58912c5",
   "launch": {
     "provider": "GCP",
     "zone": "us-central1-a",
@@ -18,11 +18,11 @@
   },
   "scope": "Qualified base OS boot. Additional disks or changed launch settings require comparison against these references; they are not qualified by this single-disk capture.",
   "firmware": {
-    "reference_url": "https://storage.googleapis.com/gce_tcb_integrity/ovmf_x64_csm/tdx/f21e6b48743fe14c2d090078ca1197f09ae4c99438677f2c79901ef80e2aeefe2f9a7eb6e3eb3b5047c4f1511731e5d3.binarypb",
-    "sha256": "cb00c3a4d12675b3a59592e3c9e69d33e37f48d95328b014883df5af0e0db693",
+    "reference_url": "https://storage.googleapis.com/gce_tcb_integrity/ovmf_x64_csm/tdx/8fd75eca6224a7adfb22d3c65d41cd0e8ba0e5d9a67d97f084fafa9aa2c1eff61829137cfd58e7e3cdaa7602c58912c5.binarypb",
+    "sha256": "9f013b1ef2d870056f99ceae0635d0648d797fb4918e940b98bbbe6d437c159b",
     "google_tcb_root_sha256": "e876bc6978bf4f3da445f98a0a82363c8c0bae5a1fc033c6df65846a6cb0f18c",
-    "firmware_sha384": "624ac419f063f0d17a261e6ba512174cd174194ffd06e72531dce3514ec7e148aa876331b95dfa20cd4341004b280fb1",
-    "firmware_binary_url": "https://storage.googleapis.com/gce_tcb_integrity/ovmf_x64_csm/624ac419f063f0d17a261e6ba512174cd174194ffd06e72531dce3514ec7e148aa876331b95dfa20cd4341004b280fb1.fd",
+    "firmware_sha384": "0ab78da00e5151d57f7c06be9f39c9f3bb6727fc91ff98db84c8436daf89b34b8046cff496954428fea880eecf9af9fa",
+    "firmware_binary_url": "https://storage.googleapis.com/gce_tcb_integrity/ovmf_x64_csm/0ab78da00e5151d57f7c06be9f39c9f3bb6727fc91ff98db84c8436daf89b34b8046cff496954428fea880eecf9af9fa.fd",
     "tdx_svn": 2,
     "memory_gib": 0,
     "early_accept": false
@@ -46,7 +46,7 @@
     {
       "type": 2147483658,
       "description": "configuration firmware volume",
-      "sha384": "98f78a03fdbd6f31e54b65dd0518b9a043b05c700339efb71ffae8335d6d1e60395dc5b0c719d5c1ccb41af64fd88849"
+      "sha384": "ff46b9e8ffb8ef8657e2004db29aba1364edcb33beddf4ac43fd6eb938019473aa887f83b28bae688fa796031bafdeb7"
     },
     {
       "type": 2147483649,
@@ -81,17 +81,17 @@
     {
       "type": 10,
       "description": "ACPI data 1",
-      "sha384": "ee0cc4f8fa34d548c7bad109ad5da7a7469c6a84967b919120b63bdfd9a50def29f37e0b7f0d40110304c70f1615998f"
+      "sha384": "dbc2b33fe6f47205c07a491cd3a7d5c57683fca2b84ca0799444b7a19b8bfc10490af2ebb6db667b1ced7e5733770301"
     },
     {
       "type": 10,
       "description": "ACPI data 2",
-      "sha384": "957129f88ef987bf483b2fd0b8b7fab43b5477e394a683f74fbf662217e8fa2279c2fed9b877ccea0c9b9be916b55cca"
+      "sha384": "19e811399e9b0b020cd8611e23c7e19ffbecb6986676f14da88cf26007187e3b9174543d84a2a6a0d24c347af87b2265"
     },
     {
       "type": 10,
       "description": "ACPI data 3",
-      "sha384": "70cb7693cd1bee8a9870f8ab7b049e06960196c7f3c1a486b771d8205446ede22d45b7bcc3bbc0e9ec44b5eb7df3b84d"
+      "sha384": "104ff0fedd64841a1b563e11659354a461d0dc0f6940be0c6b0a0061e78b276265b16da4b7c0868cc839e57a02d011d3"
     },
     {
       "type": 2147483650,
@@ -109,7 +109,7 @@
       "sha384": "23ada07f5261f12f34a0bd8e46760962d6b4d576a416f1fea1c64bc656b1d28eacf7047ae6e967c58fd2a98bfa74c298"
     }
   ],
-  "rtmr0": "48ab35e114e8a9fc0e8c35ab171c457c36d40ae5f040c738e51cc4ba6cdf7c371a7d877ff3f12e2af3fd8745682f9693",
+  "rtmr0": "c203fa63240082a48473c0f64f16d18837d709429fc656c387f37788564adbf865bf7526ee2bbaeea9db225a92d660b8",
   "uki": {
     "stub_sha256": "81860e6a527c0cff65c8c8c238618b86c97397a6d2e7680eac3586f5cc811240",
     "section_order": [
@@ -123,31 +123,31 @@
     "measurement": "systemd-stub section name including ASCII NUL, then virtual-size section bytes; SHA384 extensions into RTMR2"
   },
   "evidence": {
-    "verified_at": "2026-11-05T14:37:32+00:00",
-    "source_commit": "b3cbb3013a0961eaa2e0a78b8c9bccd4686ac00a",
+    "verified_at": "2026-12-31T01:15:01+00:00",
+    "source_commit": "323b41627689e211b8cf70409326b556842151f6",
     "source_repository": "Azel-Labs/Ada-image",
-    "source_ref": "refs/heads/main",
-    "hardware_verifier": "dcap-qvl 0.6.5",
+    "source_ref": "refs/tags/v0.2.2",
+    "hardware_verifier": "dcap-qvl 0.7.1",
     "collateral_source": "https://api.trustedservices.intel.com",
-    "image_verifier": "GitHub CLI 2.83.0; exact repository/workflow/source ref/source commit/workflow commit; GitHub-hosted runner",
+    "image_verifier": "GitHub CLI attestation verify with pinned repository, workflow, tag and commit on GitHub-hosted runners",
     "files": {
-      "ccel-replay.json": "e0c2ed61016490140dfee4734e4012a18a5efa5fcd3744b81a03ff62a50e52ed",
+      "ccel-replay.json": "d5d934d3e9ee9a6fe497459c8043e46648a8ac551f99eb9392c61e208322fc0b",
       "ccel-table.bin": "c716398993cc26ddb97450072db1970cb6c7e102f0e3666a0b8f873204324829",
-      "ccel.bin": "06eade6f9375ece81c1c4e464b51d1e8ae3334fd9f9c76279fbaac17129783f4",
-      "google-firmware-verification.json": "4d801dc5d04f61c9b102f1f56aaf16314db056fc67889cc1d1c8c4cf41e33f98",
-      "google-launch-endorsement.binarypb": "cb00c3a4d12675b3a59592e3c9e69d33e37f48d95328b014883df5af0e0db693",
+      "ccel.bin": "433dc3b1b3d8dbe3cfd7180599a4f4af828e81d64d3080d73b9deb694b354e62",
+      "google-firmware-verification.json": "411e2c8fd56e0193c799a1034b66f072781b03225821723987bf6b2e85c9df73",
+      "google-launch-endorsement.binarypb": "9f013b1ef2d870056f99ceae0635d0648d797fb4918e940b98bbbe6d437c159b",
       "google-tcb-root.crt": "e876bc6978bf4f3da445f98a0a82363c8c0bae5a1fc033c6df65846a6cb0f18c",
       "google-tcb-root.pem": "924f25618b1aeb442469c2a318803b2438dc905ff58c54be91ca90ba77cfed74",
-      "image-measurement-comparison.json": "422206b2d89e08b0735188771e28ebc5f55fa41790f8fe6e5ce33fd0d1d822a7",
-      "instance.json": "edb155d30da73f5f2198edf2899c6dbf5e0032cb9e9113c3d48619751b4b81b2",
-      "intel-collateral.json": "bcfafbf6028987a3402da3bf1c0329c0b5e9de5cabcce5d8ecc99345f0dcaee5",
-      "intel-quote-verification.json": "78cb821a6c0e5ec1de0441aee3041f19c0108d3a542fb9206efa2c8d51431fa5",
-      "nonce.bin": "18e8b67e8fde0391c8a98bbebae1e6a548a8ed344003b4aec217acb531693b82",
-      "os-release.json": "d76405c52eb47085c68cf5a9adf8e69aba1ece6eeec5aa29e23fd8c5c6997598",
-      "os-release.sigstore.json": "bf59b322cb7f6f026c08a0899e1e43b267306438d07805719f76c1518ba925c0",
-      "qualification-summary.json": "240db72b549274c5b89571d0e7f593ba8aed9b67cb2f52c9e77a3d48151bf9f7",
-      "quote.bin": "8b037b28600231be50b43221ef017c0ea1883f8cd42226c27eb83a192c6ea7d4",
-      "sigstore-verification.json": "5956f8a9702c1dc9fbccbb4a0a2a4620b3735bc885aaa307129b1ff7c7754cba"
+      "image-measurement-comparison.json": "4b0b9d0895398216dde8ffcfbb351ac3e8e7cadfb587ea9498accc4b2d3b78ec",
+      "instance.json": "ea3fad255d240e5d1f5da14e8f5ba0e1b3a811a9dd47a6f96c876d2f999149ff",
+      "intel-collateral.json": "fa1d1ffd017d0484f9e324920dbe0ad7e245c7421dc2684469719d3cfe95af6b",
+      "intel-quote-verification.json": "0c607a73ada26c1ca0737f12c8d0826dfe37bc7ad73a3b357e6eba3e4659d800",
+      "nonce.bin": "c2a64e8c4ba4975ead5735dca108b8e6d2820af4f83ba209a7fe59d4b758f079",
+      "os-release.json": "22f691d4cc45edce64b3a03d38c24b113a258440c4a1391a0363598381e07cb8",
+      "os-release.sigstore.json": "17019a8a4241d9142dfd23fb5b8788f3e34309a79df392f2265f7f3ba1bce8a1",
+      "qualification-summary.json": "564cb98cbeb12559689ad6791d3ab5bba24bc953d32581a9e6ad6ca944f90bb8",
+      "quote.bin": "a197f75f232cef9a8fc9642e7ec1ec3f3180a8273ce9fb6c5cf57778fe5d4f3d",
+      "sigstore-verification.json": "fe10110a40b7243da0619e822e6e7ae81275b5f19e6b51bd55149aa0d62cf3d7"
     }
   }
 }
